@@ -8,7 +8,7 @@ Antud veebileht koos selle juurde käivate osadega sai loodud seoses õppeaine S
 Selline range ülesannete jaotus meil puudus. Alguses leppisime kokku, et üleüldiste html ja css oskuste täiendamiseks hakkame igaüks mingit osa ülesandest tegema ning kui ühel hetkel kokku saame, paneme eraldi tehtud osad kokku ja teeme ühiselt juurde osa, mis puudu on. Arutasime jooksvalt näiteks millise vahelehe või _stylesheet_'iga keegi parasjagu tegeleb, et lõpuks poleks kõik teinud oma valmisversiooni samast asjast.
 # Väljakutsed ja uued oskused
 Peamine väljakutse seisnes ühise aja leidmises, et selle projektiga tegelemiseks füüsiliselt kokku saada. Seetõttu oligi lahenduseks kokkulepe, et kõik teevad omaette mingi osa ära. Samuti oli raske hinnata kellel millised oskused html ja css osas on. Seetõttu jäi ka ülesannete jaotus vabamaks, et oleks võimalik proovida erinevate osade tegemist. See pole küll kõige praktilisem tööjaotus, aga andis võimaluse kõigil oma oskusi võimalikult palju arendada. Just selle vaba tööjaotuse ning südametunnistuse järgi töösse panustamise tõttu täiendasime oma teadmisi ehk kõige rohkem. Seega html ja css kohta õppisime palju. Samuti õppisime töötama tiimis, millel puudus range struktuur ning selline "rühmaliider", kes asja kulgu pidevalt kontrolliks. Rühma liikmed olid võrdsed.
-# Kasutatud materjalid jms
+# Kasutatud materjalid:
 Erinevaid materjale kasutasime palju, aga erilisemat äramärkimist vajavad on siin:
 https://www.lipsum.com/
 https://www.w3schools.com/html/html_attributes.asp
